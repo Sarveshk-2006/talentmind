@@ -1,0 +1,6 @@
+{
+  "name": "TalentMind AI",
+  "description": "Next-Generation Agentic AI Recruitment Intelligence Platform featuring semantic candidate matching, recruiter analytics, and an interactive hiring copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
